@@ -2,3 +2,7 @@ streamlit
 yfinance
 plotly
 pandas
+numpy
+lxml
+requests
+curl_cffi
